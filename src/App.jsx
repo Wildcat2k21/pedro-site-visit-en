@@ -57,10 +57,7 @@ function App() {
           <h2 className="h2-header h-header day-card__header">🎴 Card of the Day</h2>
           
           <div className="day-card__sketch">
-            {
-              cardDescription ?
-                <span className="day-card__description">{cardDescription}</span> : <></>
-            }
+            <span className="day-card__description">{cardDescription}</span>
             <TarotSketch dayCard={dayCard} />
           </div>
         </section>
