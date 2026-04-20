@@ -55,8 +55,12 @@ function App() {
 
         <section id="day-card" className="day-card">
           <h2 className="h2-header h-header day-card__header">🎴 Card of the Day</h2>
+          
           <div className="day-card__sketch">
-            <span className="day-card__description">{cardDescription}</span>
+            {
+              cardDescription ?
+                <span className="day-card__description">{cardDescription}</span> : <></>
+            }
             <TarotSketch dayCard={dayCard} />
           </div>
         </section>
